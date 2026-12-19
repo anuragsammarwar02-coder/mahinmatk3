@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152d">
+<title>Munnaf Trader | Contact Admin</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1802714260785182');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1802714260785182&ev=PageView&noscript=1" alt="">
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    min-height:100vh;
+    overflow-x:hidden;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:28px 16px;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    color:#fff;
+    background:linear-gradient(135deg,#07152d,#142e59,#650d20);
+}
+canvas {
+    position:fixed;
+    inset:auto 0 0;
+    width:100%;
+    height:45%;
+    z-index:0;
+    opacity:.25;
+    pointer-events:none;
+}
+.container {
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:480px;
+    padding:28px 20px 25px;
+    border:1px solid #ffd70055;
+    border-radius:24px;
+    background:linear-gradient(145deg,#ffffff12,#00000020);
+    box-shadow:0 18px 55px #0007, inset 0 1px #ffffff20;
+    backdrop-filter:blur(8px);
+}
+.logo {
+    width:138px;
+    height:138px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:5px solid #ffd700;
+    border-radius:50%;
+    color:#ffd700;
+    background:linear-gradient(145deg,#142e59,#050505);
+    font-size:86px;
+    font-weight:900;
+    text-shadow:0 0 18px #ffd700;
+    box-shadow:0 0 30px #ffd70075;
+    animation:glow 2.5s ease-in-out infinite;
+}
+@keyframes glow {
+    0%,100% { transform:translateY(0); box-shadow:0 0 14px #ffd70070; }
+    50% { transform:translateY(-6px); box-shadow:0 0 34px #ffd700; }
+}
+.title {
+    margin-top:22px;
+    color:#ffd700;
+    font-size:30px;
+    font-weight:900;
+    letter-spacing:1px;
+    text-shadow:0 0 14px #ffd70070;
+}
+.subtitle { margin-top:9px; font-size:15px; font-weight:800; letter-spacing:2px; }
+.tag { margin:17px 0 20px; color:#ffe88b; font-size:14px; line-height:1.7; }
+.status {
+    display:inline-block;
+    padding:9px 16px;
+    border:1px solid #ffd70070;
+    border-radius:30px;
+    color:#ffd700;
+    background:#ffffff12;
+    font-size:12px;
+    font-weight:bold;
+}
+.info {
+    margin:22px 0 18px;
+    padding:16px 12px;
+    border:1px solid #ffffff20;
+    border-radius:13px;
+    color:#fff4c2;
+    background:#ffffff10;
+    font-size:14px;
+    line-height:1.7;
+}
+.contact-btn {
+    display:block;
+    width:100%;
+    padding:18px 12px;
+    border-radius:14px;
+    color:#111;
+    background:linear-gradient(90deg,#ffe000,#ffb700);
+    box-shadow:0 5px 24px #ffd70065;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:900;
+    transition:transform .2s ease, box-shadow .2s ease;
+    animation:pulse 1.8s infinite;
+}
+.contact-btn:hover { box-shadow:0 7px 30px #ffd700a0; }
+.contact-btn:active { transform:scale(.97); }
+@keyframes pulse {
+    0%,100% { transform:scale(1); }
+    50% { transform:scale(1.025); }
+}
+.footer { margin-top:22px; color:#ffffffa8; font-size:11px; line-height:1.8; }
+@media(max-width:400px) {
+    .container { padding:24px 16px; }
+    .logo { width:120px; height:120px; font-size:74px; }
+    .title { font-size:26px; }
+    .contact-btn { font-size:15px; }
+}
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; scroll-behavior:auto !important; }
+}
+</style>
+</head>
+<body>
+<canvas id="chart" aria-hidden="true"></canvas>
+
+<main class="container">
+    <div class="logo" aria-label="Munnaf Trader logo">M</div>
+    <h1 class="title">MUNNAF TRADER</h1>
+    <p class="subtitle">OFFICIAL ADMIN CONTACT</p>
+    <p class="tag">✦ MUNNAF TRADER ✦<br>For queries and assistance, contact the admin directly.</p>
+    <div class="status">● OFFICIAL CONTACT</div>
+    <div class="info">
+        💬 Have a question?<br>
+        Tap the button below to connect with the admin on Telegram.
+    </div>
+    <a class="contact-btn"
+       href="https://t.me/Munnaf_telugu/?text=%F0%9D%90%8C%F0%9D%90%8E%F0%9D%90%8D%F0%9D%90%84%F0%9D%90%98_%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%95%F0%9D%90%84%F0%9D%90%92%F0%9D%90%93_%F0%9D%90%92%F0%9D%90%88%F0%9D%90%91%E2%9D%A4%EF%B8%8F"
+       target="_blank" rel="noopener noreferrer">
+        💬 CONTACT ADMIN NOW
+    </a>
+    <footer class="footer">
+        MUNNAF TRADER<br>
+        Official Admin Contact<br><br>
+        © 2026 MUNNAF TRADER
+    </footer>
+</main>
+
+<script>
+const canvas = document.getElementById('chart');
+const ctx = canvas.getContext('2d');
+let candles = [];
+const candleW = 7;
+const gap = 12;
+const speed = 0.7;
+
+function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(window.innerWidth * dpr);
+    canvas.height = Math.floor(window.innerHeight * 0.45 * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+function makeCandle() {
+    const open = Math.random() * 80 + 20;
+    const close = open + (Math.random() - 0.5) * 35;
+    return {
+        open, close,
+        high: Math.max(open, close) + 8,
+        low: Math.min(open, close) - 8,
+        x: -20
+    };
+}
+function resetCandles() {
+    candles = [];
+    const count = Math.ceil(window.innerWidth / (candleW + gap)) + 5;
+    for (let i = 0; i < count; i++) {
+        const candle = makeCandle();
+        candle.x = i * (candleW + gap);
+        candles.push(candle);
+    }
+}
+function draw() {
+    const width = window.innerWidth;
+    const height = window.innerHeight * 0.45;
+    ctx.clearRect(0, 0, width, height);
+    for (const c of candles) {
+        c.x += speed;
+        const base = height * 0.75;
+        const scale = 2;
+        const openY = base - c.open * scale;
+        const closeY = base - c.close * scale;
+        const highY = base - c.high * scale;
+        const lowY = base - c.low * scale;
+        ctx.strokeStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.moveTo(c.x + candleW / 2, highY);
+        ctx.lineTo(c.x + candleW / 2, lowY);
+        ctx.stroke();
+        ctx.fillStyle = c.close > c.open ? '#00e676' : '#ff5252';
+        ctx.fillRect(c.x, Math.min(openY, closeY), candleW, Math.max(2, Math.abs(openY - closeY)));
+        if (c.x > width + 20) {
+            Object.assign(c, makeCandle());
+            c.x = -20;
+        }
+    }
+    requestAnimationFrame(draw);
+}
+resize();
+resetCandles();
+window.addEventListener('resize', () => { resize(); resetCandles(); });
+draw();
+</script>
+</body>
+</html>
